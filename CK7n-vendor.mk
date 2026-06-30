@@ -799,7 +799,7 @@ PRODUCT_PACKAGES += \
     libfgauge_gm30 \
     libfile_op \
     libforkexecwrap \
-    libformatter \
+    libformatter_vendor \
     libfsmaudio \
     libged \
     libgf_hal \
